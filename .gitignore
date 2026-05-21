@@ -1,0 +1,47 @@
+# Node / Next.js
+node_modules/
+.next/
+out/
+.turbo/
+*.tsbuildinfo
+.env.local
+.env*.local
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Go
+services/harness/harness
+services/harness/bin/
+*.test
+*.out
+
+# Data / corpus
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Android
+apps/android/.gradle/
+apps/android/build/
+apps/android/app/build/
+apps/android/local.properties
+apps/android/.idea/
+apps/android/captures/
+apps/android/.cxx/
+*.iml
+*.apk
+*.aab
+*.keystore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo

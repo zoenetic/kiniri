@@ -1,0 +1,11 @@
+{
+  "name": "kiniri",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Personal AI chat application: Next.js web UI + Go harness + Android WebView.",
+  "scripts": {
+    "dev:web": "pnpm --filter @kiniri/web dev",
+    "build:web": "pnpm --filter @kiniri/web build"
+  },
+  "packageManager": "pnpm@10.33.0"
+}
